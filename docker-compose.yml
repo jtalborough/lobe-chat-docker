@@ -83,8 +83,6 @@ services:
     environment:
       - MEM0_API_KEY=${MEM0_API_KEY}
       - MEM0_DEFAULT_USER_ID=${MEM0_DEFAULT_USER_ID}
-    ports:
-      - "8080:8081"
     depends_on:
       - lobe-chat
 
