@@ -47,3 +47,10 @@ These variables are only needed if you want to use an S3-compatible service (lik
 -   `S3_ENDPOINT`: The endpoint URL of your S3 service.
 -   `S3_BUCKET`: The name of your S3 bucket.
 -   `S3_PUBLIC_DOMAIN`: The public-facing URL for accessing files in your bucket.
+
+### Mem0 Memory Integration
+
+These variables are needed to enable Mem0 long-term memory support via MCP server.
+
+-   `MEM0_API_KEY`: Your Mem0 API key from https://app.mem0.ai
+-   `MEM0_DEFAULT_USER_ID`: Default user ID for memory storage (optional, defaults to "default_user")
